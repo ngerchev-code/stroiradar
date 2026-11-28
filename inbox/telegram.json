@@ -203,14 +203,14 @@
   "bazar-15nuzgc"
  ],
  "diag": {
-  "at": "2026-11-28T17:51:21.662Z",
+  "at": "2026-11-28T23:05:22.197Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W47"
