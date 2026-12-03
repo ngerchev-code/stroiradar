@@ -130,7 +130,9 @@
   "kleinanzeigen-1vzgg1g",
   "kleinanzeigen-yozr0z",
   "kleinanzeigen-y5rvke",
-  "machineseeker-is5l1f"
+  "machineseeker-is5l1f",
+  "kleinanzeigen-qzp1u7",
+  "machineseeker-1ui4wuf"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -207,10 +209,11 @@
   "bazar-1kxa14f",
   "mobilebg-1f33qk8",
   "kleinanzeigen-1v7duaz",
-  "bazar-15nuzgc"
+  "bazar-15nuzgc",
+  "bazar-mdalpi"
  ],
  "diag": {
-  "at": "2026-12-02T16:55:19.831Z",
+  "at": "2026-12-03T18:43:13.199Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
