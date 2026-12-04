@@ -213,14 +213,14 @@
   "bazar-mdalpi"
  ],
  "diag": {
-  "at": "2026-12-03T18:43:13.199Z",
+  "at": "2026-12-04T09:52:07.410Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W48"
