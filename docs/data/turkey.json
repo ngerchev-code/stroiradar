@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:29:34Z",
+  "updated": "2026-12-04T03:24:16Z",
   "source": "arabam.com (през Claude)",
   "items": [
     {
@@ -241,6 +241,36 @@
       "year": "2023",
       "firstSeen": "2026-10-20T18:22:05Z",
       "date": "2026-10-20T18:22:05Z"
+    },
+    {
+      "id": "arabam-46064397",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Hidromek — GÖRKEM MAKİNE'DEN SATILIK HİDROMEK 3CX · 2012",
+      "price": "1.875.000 TL",
+      "location": "Yalova Çiftlikköy, Турция",
+      "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/gorkem-makine-den-satilik-hidromek-3cx/46064397",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/12/03/46064397/3c5ae4e9-c82b-44c4-a997-d6094ffd0315_image_for_silan_46064397_240x180.jpg",
+      "desc": "Hidromek верижен багер, 2012 г.",
+      "hint": "ekskavator hidromek",
+      "year": "2012",
+      "firstSeen": "2026-12-04T03:24:16Z",
+      "date": "2026-12-04T03:24:16Z"
+    },
+    {
+      "id": "arabam-45878513",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Hidromek — GÖRKEM MAKİNE'DEN KİRALIK-SATILIK HİDROMEK 102S · 2022",
+      "price": "4.400.000 TL",
+      "location": "Yalova Çiftlikköy, Турция",
+      "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/gorkem-makine-den-kiralik-satilik-hidromek-102s/45878513",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/11/24/45878513/f4dab8c3-99a7-4629-b7a1-1d51ffecad5e_image_for_silan_45878513_240x180.jpg",
+      "desc": "Hidromek верижен багер, 2022 г.",
+      "hint": "ekskavator hidromek",
+      "year": "2022",
+      "firstSeen": "2026-12-04T03:24:16Z",
+      "date": "2026-12-04T03:24:16Z"
     },
     {
       "id": "arabam-45878516",
