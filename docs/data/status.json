@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05T09:13:02.564Z",
+ "updated": "2026-12-05T18:05:41.804Z",
  "status": {
   "mobilebg": {
    "name": "Mobile.bg",
    "ok": 1,
    "err": 0,
    "lastError": "",
-   "at": "2026-12-05T09:09:10.783Z"
+   "at": "2026-12-05T18:00:04.092Z"
   },
   "machineseeker": {
    "name": "Machineseeker",
    "ok": 12,
    "err": 16,
    "lastError": "HTTP 404",
-   "at": "2026-12-05T09:09:23.658Z"
+   "at": "2026-12-05T18:00:16.699Z"
   },
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": 28,
    "err": 0,
    "lastError": "",
-   "at": "2026-12-05T09:09:23.680Z"
+   "at": "2026-12-05T18:00:16.820Z"
   },
   "bazar": {
    "name": "Bazar.bg",
    "ok": 50,
    "err": 0,
    "lastError": "",
-   "at": "2026-12-05T09:10:08.298Z"
+   "at": "2026-12-05T18:01:36.775Z"
   }
  }
 }
