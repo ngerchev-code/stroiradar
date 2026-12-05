@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-05T06:23:42Z",
+  "updated": "2026-12-05T09:24:23Z",
   "source": "arabam.com (през Claude)",
   "items": [
+    {
+      "id": "arabam-43516805",
+      "source": "arabam",
+      "type": "sale",
+      "title": "K4 A8 SERVİS BAKILIGaleriden Hidromek Ankara · 2024",
+      "price": "4.190.000 TL",
+      "location": "Ankara Sincan, Турция",
+      "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/k4-a8-servis-bakiligaleriden-hidromek-ankara/43516805",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/09/07/43516805/2c188e23-a397-4506-bfc9-005d9ea0e13c_image_for_silan_43516805_240x180.jpg",
+      "desc": "Hidromek комбиниран багер, 2024 г.",
+      "hint": "beko loder kazici yukleyici hidromek",
+      "year": "2024",
+      "firstSeen": "2026-10-20T18:22:05Z",
+      "date": "2026-10-20T18:22:05Z"
+    },
     {
       "id": "arabam-45888560",
       "source": "arabam",
@@ -46,21 +61,6 @@
       "year": "2016",
       "firstSeen": "2026-12-01T21:29:26Z",
       "date": "2026-12-01T21:29:26Z"
-    },
-    {
-      "id": "arabam-43516805",
-      "source": "arabam",
-      "type": "sale",
-      "title": "K4 A8 SERVİS BAKILIGaleriden Hidromek Ankara · 2024",
-      "price": "4.190.000 TL",
-      "location": "Ankara Sincan, Турция",
-      "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/k4-a8-servis-bakiligaleriden-hidromek-ankara/43516805",
-      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/09/07/43516805/2c188e23-a397-4506-bfc9-005d9ea0e13c_image_for_silan_43516805_240x180.jpg",
-      "desc": "Hidromek комбиниран багер, 2024 г.",
-      "hint": "beko loder kazici yukleyici hidromek",
-      "year": "2024",
-      "firstSeen": "2026-10-20T18:22:05Z",
-      "date": "2026-10-20T18:22:05Z"
     },
     {
       "id": "arabam-45382930",
