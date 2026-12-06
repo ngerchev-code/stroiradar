@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:24:12Z",
+  "updated": "2026-12-06T06:28:56Z",
   "source": "arabam.com (през Claude)",
   "items": [
     {
@@ -241,6 +241,21 @@
       "year": "2023",
       "firstSeen": "2026-10-20T18:22:05Z",
       "date": "2026-10-20T18:22:05Z"
+    },
+    {
+      "id": "arabam-41987517",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Sahibinden Hidromek · 2015",
+      "price": "3.150.000 TL",
+      "location": "İstanbul Şile, Турция",
+      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek/41987517",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/07/12/41987517/135b10ed-70e1-4abd-9003-a9b4f3402846_image_for_silan_41987517_240x180.jpg",
+      "desc": "Hidromek верижен багер, 2015 г.",
+      "hint": "ekskavator hidromek",
+      "year": "2015",
+      "firstSeen": "2026-12-06T06:28:56Z",
+      "date": "2026-12-06T06:28:56Z"
     },
     {
       "id": "arabam-46064397",
