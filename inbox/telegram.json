@@ -138,7 +138,9 @@
   "kleinanzeigen-1rdv0cz",
   "kleinanzeigen-ug6cr2",
   "kleinanzeigen-37ssa1",
-  "kleinanzeigen-p7qx80"
+  "kleinanzeigen-p7qx80",
+  "kleinanzeigen-epu0ie",
+  "kleinanzeigen-1y9j3y5"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -216,10 +218,11 @@
   "mobilebg-1f33qk8",
   "kleinanzeigen-1v7duaz",
   "bazar-15nuzgc",
-  "bazar-mdalpi"
+  "bazar-mdalpi",
+  "kleinanzeigen-emyrji"
  ],
  "diag": {
-  "at": "2026-12-07T02:54:27.583Z",
+  "at": "2026-12-07T12:21:57.684Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
