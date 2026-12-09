@@ -144,7 +144,9 @@
   "kleinanzeigen-u8ld8x",
   "machineseeker-13cj8gm",
   "mobilebg-15msr7x",
-  "kleinanzeigen-1h32inh"
+  "kleinanzeigen-1h32inh",
+  "kleinanzeigen-15g04fs",
+  "machineseeker-n0wekj"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -227,7 +229,7 @@
   "mobilebg-14jue7m"
  ],
  "diag": {
-  "at": "2026-12-08T13:19:33.979Z",
+  "at": "2026-12-09T00:11:21.023Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
