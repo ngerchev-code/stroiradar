@@ -233,14 +233,14 @@
   "kleinanzeigen-hd372d"
  ],
  "diag": {
-  "at": "2026-12-10T01:47:01.179Z",
+  "at": "2026-12-10T16:09:17.263Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W49"
