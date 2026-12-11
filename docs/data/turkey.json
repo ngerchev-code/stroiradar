@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:23:14Z",
+  "updated": "2026-12-11T03:23:44Z",
   "source": "arabam.com (през Claude)",
   "items": [
     {
@@ -16,6 +16,21 @@
       "year": "2024",
       "firstSeen": "2026-10-20T18:22:05Z",
       "date": "2026-10-20T18:22:05Z"
+    },
+    {
+      "id": "arabam-44744327",
+      "source": "arabam",
+      "type": "sale",
+      "title": "HİDROMEK 4CX 2024 MODEL 4100 saa te",
+      "price": "4.450.000 TL",
+      "location": "Diyarbakır Bağlar, Турция",
+      "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/hidromek-4cx-2024-model-4100-saa-te/44744327",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/10/10/44744327/bff88f0e-a6e2-4dc5-b00b-7d9a61fd866e_image_for_silan_44744327_800x600.jpg",
+      "desc": "Hidromek комбиниран багер, 2024 г.",
+      "hint": "beko loder kazici yukleyici hidromek",
+      "year": 2024,
+      "firstSeen": "2026-12-11T03:23:44Z",
+      "date": "2026-12-11T03:23:44Z"
     },
     {
       "id": "arabam-45888560",
