@@ -151,7 +151,8 @@
   "kleinanzeigen-1m5jg8u",
   "mobilebg-1jf66ez",
   "kleinanzeigen-131zr0d",
-  "kleinanzeigen-1y7e6c4"
+  "kleinanzeigen-1y7e6c4",
+  "kleinanzeigen-1s449xd"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -234,10 +235,11 @@
   "mobilebg-14jue7m",
   "kleinanzeigen-hd372d",
   "bazar-1q8kj0o",
-  "mobilebg-1nadi9a"
+  "mobilebg-1nadi9a",
+  "bazar-1rvcwbg"
  ],
  "diag": {
-  "at": "2026-12-13T22:13:35.150Z",
+  "at": "2026-12-14T10:04:26.128Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
@@ -247,5 +249,5 @@
   "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
- "sentWeek": "2026-W49"
+ "sentWeek": "2026-W50"
 }
