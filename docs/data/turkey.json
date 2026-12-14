@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-14T09:23:43Z",
+  "updated": "2026-12-14T12:23:43Z",
   "source": "arabam.com (през Claude)",
   "items": [
+    {
+      "id": "arabam-42018541",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Hidromek — Faturalı 4cx motor pompa sıfır · 2008",
+      "price": "1.630.000 TL",
+      "location": "Ordu Gölköy, Турция",
+      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/faturali-4cx-motor-pompa-sifir/42018541",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/07/13/42018541/a21c742f-9916-48c9-b34b-725460e2f156_image_for_silan_42018541_800x600.jpg",
+      "desc": "Hidromek комбиниран багер, 2008 г.",
+      "hint": "beko loder kazici yukleyici hidromek",
+      "year": "2008",
+      "firstSeen": "2026-12-13T18:23:39Z",
+      "date": "2026-12-13T18:23:39Z"
+    },
     {
       "id": "arabam-44744327",
       "source": "arabam",
@@ -211,21 +226,6 @@
       "year": "2023",
       "firstSeen": "2026-10-20T18:22:05Z",
       "date": "2026-10-20T18:22:05Z"
-    },
-    {
-      "id": "arabam-42018541",
-      "source": "arabam",
-      "type": "sale",
-      "title": "Hidromek — Faturalı 4cx motor pompa sıfır · 2008",
-      "price": "1.630.000 TL",
-      "location": "Ordu Gölköy, Турция",
-      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/faturali-4cx-motor-pompa-sifir/42018541",
-      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/07/13/42018541/a21c742f-9916-48c9-b34b-725460e2f156_image_for_silan_42018541_800x600.jpg",
-      "desc": "Hidromek комбиниран багер, 2008 г.",
-      "hint": "beko loder kazici yukleyici hidromek",
-      "year": "2008",
-      "firstSeen": "2026-12-13T18:23:39Z",
-      "date": "2026-12-13T18:23:39Z"
     },
     {
       "id": "arabam-46205290",
