@@ -152,7 +152,9 @@
   "mobilebg-1jf66ez",
   "kleinanzeigen-131zr0d",
   "kleinanzeigen-1y7e6c4",
-  "kleinanzeigen-1s449xd"
+  "kleinanzeigen-1s449xd",
+  "machineseeker-6dqb6l",
+  "machineseeker-1gea1sb"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -239,7 +241,7 @@
   "bazar-1rvcwbg"
  ],
  "diag": {
-  "at": "2026-12-14T10:04:26.128Z",
+  "at": "2026-12-15T07:26:21.627Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
