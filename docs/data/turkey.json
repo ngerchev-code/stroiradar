@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:23:38Z",
+  "updated": "2026-12-16T21:23:47Z",
   "source": "arabam.com (през Claude)",
   "items": [
     {
@@ -106,36 +106,6 @@
       "year": "2005",
       "firstSeen": "2026-12-02T15:24:23Z",
       "date": "2026-12-02T15:24:23Z"
-    },
-    {
-      "id": "arabam-44903225",
-      "source": "arabam",
-      "type": "sale",
-      "title": "Sahibinden Hidromek · 2007",
-      "price": "1.425.000 TL",
-      "location": "Sivas Merkez, Турция",
-      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek/44903225",
-      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/10/17/44903225/20dbac17-2afd-401c-93ec-dc8ef9e0507e_image_for_silan_44903225_240x180.jpg",
-      "desc": "Hidromek комбиниран багер, 2007 г.",
-      "hint": "beko loder kazici yukleyici hidromek",
-      "year": "2007",
-      "firstSeen": "2026-10-20T18:22:05Z",
-      "date": "2026-10-20T18:22:05Z"
-    },
-    {
-      "id": "arabam-39253913",
-      "source": "arabam",
-      "type": "sale",
-      "title": "Sahibinden Hidromek · 1998",
-      "price": "725.000 TL",
-      "location": "Bursa Osmangazi, Турция",
-      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek/39253913",
-      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/04/01/39253913/d435496f-19a7-45ac-9607-70b841235c0e_image_for_silan_39253913_240x180.jpg",
-      "desc": "Hidromek комбиниран багер, 1998 г.",
-      "hint": "beko loder kazici yukleyici hidromek",
-      "year": "1998",
-      "firstSeen": "2026-10-20T18:22:05Z",
-      "date": "2026-10-20T18:22:05Z"
     },
     {
       "id": "arabam-44470916",
