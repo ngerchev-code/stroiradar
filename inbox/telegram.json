@@ -247,17 +247,18 @@
   "bazar-1q8kj0o",
   "mobilebg-1nadi9a",
   "bazar-1rvcwbg",
-  "bazar-g616yb"
+  "bazar-g616yb",
+  "mobilebg-rwgtdm"
  ],
  "diag": {
-  "at": "2026-12-17T15:32:48.872Z",
+  "at": "2026-12-17T19:59:28.755Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W50"
