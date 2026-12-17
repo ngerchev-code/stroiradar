@@ -250,14 +250,14 @@
   "bazar-g616yb"
  ],
  "diag": {
-  "at": "2026-12-17T08:53:32.859Z",
+  "at": "2026-12-17T15:32:48.872Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W50"
