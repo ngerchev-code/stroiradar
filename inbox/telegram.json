@@ -158,7 +158,9 @@
   "kleinanzeigen-xx1dyd",
   "bazar-1y9k4ne",
   "kleinanzeigen-133f32c",
-  "kleinanzeigen-k763u3"
+  "kleinanzeigen-k763u3",
+  "machineseeker-1fvv50a",
+  "machineseeker-xr0mc"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -246,7 +248,7 @@
   "bazar-g616yb"
  ],
  "diag": {
-  "at": "2026-12-16T22:23:06.876Z",
+  "at": "2026-12-17T02:34:47.355Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
