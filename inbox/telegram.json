@@ -261,14 +261,14 @@
   "bazar-19dhnbz"
  ],
  "diag": {
-  "at": "2026-12-20T19:45:53.044Z",
+  "at": "2026-12-20T22:58:40.150Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W50"
