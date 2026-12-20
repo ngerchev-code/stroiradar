@@ -168,7 +168,8 @@
   "kleinanzeigen-5d5xgm",
   "machineseeker-db3dry",
   "mobilebg-ghmr3x",
-  "kleinanzeigen-qatfqq"
+  "kleinanzeigen-qatfqq",
+  "kleinanzeigen-erubro"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -259,14 +260,14 @@
   "kleinanzeigen-ho5nl0"
  ],
  "diag": {
-  "at": "2026-12-20T05:04:56.789Z",
+  "at": "2026-12-20T10:54:36.870Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W50"
