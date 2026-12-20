@@ -257,17 +257,18 @@
   "bazar-g616yb",
   "mobilebg-rwgtdm",
   "mobilebg-1bvet5v",
-  "kleinanzeigen-ho5nl0"
+  "kleinanzeigen-ho5nl0",
+  "bazar-19dhnbz"
  ],
  "diag": {
-  "at": "2026-12-20T16:00:03.133Z",
+  "at": "2026-12-20T19:45:53.044Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W50"
