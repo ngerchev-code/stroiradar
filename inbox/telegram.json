@@ -179,7 +179,9 @@
   "kleinanzeigen-1axw156",
   "machineseeker-nwgh5a",
   "machineseeker-gg76fy",
-  "machineseeker-rv4qyv"
+  "machineseeker-rv4qyv",
+  "kleinanzeigen-1kxwznn",
+  "mobilebg-1mtz6lq"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -271,14 +273,14 @@
   "bazar-19dhnbz"
  ],
  "diag": {
-  "at": "2026-12-23T03:53:07.203Z",
+  "at": "2026-12-23T11:05:12.041Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W51"
