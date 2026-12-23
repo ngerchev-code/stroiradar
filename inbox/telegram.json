@@ -277,14 +277,14 @@
   "kleinanzeigen-kx2h09"
  ],
  "diag": {
-  "at": "2026-12-23T17:58:33.554Z",
+  "at": "2026-12-23T22:24:55.285Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W51"
