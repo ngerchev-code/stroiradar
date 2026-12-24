@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:23:56Z",
+  "updated": "2026-12-24T09:23:42Z",
   "source": "arabam.com (през Claude)",
   "items": [
     {
@@ -16,21 +16,6 @@
       "year": "2005",
       "firstSeen": "2026-12-24T03:23:56Z",
       "date": "2026-12-24T03:23:56Z"
-    },
-    {
-      "id": "arabam-46425123",
-      "source": "arabam",
-      "type": "sale",
-      "title": "Sahibinden Hidromek 2017 Model",
-      "price": "3.500.000 TL",
-      "location": "Hatay Yayladağı, Турция",
-      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek-2017-model/46425123",
-      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/12/23/46425123/cb846d36-8912-47e0-9864-e5e81d4c08cd_image_for_silan_46425123_800x600.jpg",
-      "desc": "Hidromek верижен багер, 2017 г.",
-      "hint": "ekskavator hidromek",
-      "year": "2017",
-      "firstSeen": "2026-12-23T18:23:25Z",
-      "date": "2026-12-23T18:23:25Z"
     },
     {
       "id": "arabam-46413142",
@@ -66,7 +51,7 @@
       "id": "arabam-44744327",
       "source": "arabam",
       "type": "sale",
-      "title": "HİDROMEK 4CX 2024 MODEL 4100 saa te",
+      "title": "Hidromek — HİDROMEK 4CX 2024 MODEL 4100 saa te",
       "price": "4.450.000 TL",
       "location": "Diyarbakır Bağlar, Турция",
       "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/hidromek-4cx-2024-model-4100-saa-te/44744327",
@@ -228,10 +213,25 @@
       "date": "2026-10-20T18:22:05Z"
     },
     {
+      "id": "arabam-46425123",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Sahibinden Hidromek 2017 Model",
+      "price": "3.500.000 TL",
+      "location": "Hatay Yayladağı, Турция",
+      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek-2017-model/46425123",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/12/23/46425123/cb846d36-8912-47e0-9864-e5e81d4c08cd_image_for_silan_46425123_800x600.jpg",
+      "desc": "Hidromek верижен багер, 2017 г.",
+      "hint": "ekskavator hidromek",
+      "year": "2017",
+      "firstSeen": "2026-12-23T18:23:25Z",
+      "date": "2026-12-23T18:23:25Z"
+    },
+    {
       "id": "arabam-46064397",
       "source": "arabam",
       "type": "sale",
-      "title": "GÖRKEM MAKİNE'DEN SATILIK HİDROMEK 3CX · 2012",
+      "title": "Hidromek — GÖRKEM MAKİNE'DEN SATILIK HİDROMEK 3CX · 2012",
       "price": "1.875.000 TL",
       "location": "Yalova Çiftlikköy, Турция",
       "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/gorkem-makine-den-satilik-hidromek-3cx/46064397",
@@ -246,7 +246,7 @@
       "id": "arabam-45878513",
       "source": "arabam",
       "type": "sale",
-      "title": "GÖRKEM MAKİNE'DEN KİRALIK-SATILIK HİDROMEK 102S · 2022",
+      "title": "Hidromek — GÖRKEM MAKİNE'DEN KİRALIK-SATILIK HİDROMEK 102S · 2022",
       "price": "4.400.000 TL",
       "location": "Yalova Çiftlikköy, Турция",
       "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/gorkem-makine-den-kiralik-satilik-hidromek-102s/45878513",
@@ -276,7 +276,7 @@
       "id": "arabam-44720557",
       "source": "arabam",
       "type": "sale",
-      "title": "HİDROMEK 230 5100 SAATE ÇOK TEMİZ · 2024",
+      "title": "Hidromek — HİDROMEK 230 5100 SAATE ÇOK TEMİZ · 2024",
       "price": "5.750.000 TL",
       "location": "Diyarbakır Bağlar, Турция",
       "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/hidromek-230-5100-saate-cok-temiz/44720557",
@@ -291,7 +291,7 @@
       "id": "arabam-45878516",
       "source": "arabam",
       "type": "sale",
-      "title": "GÖRKEM MAKİNE'DEN 2013 MODEL SATILIK HİDROMEK",
+      "title": "Hidromek — GÖRKEM MAKİNE'DEN 2013 MODEL SATILIK HİDROMEK",
       "price": "1.900.000 TL",
       "location": "Yalova Çiftlikköy, Турция",
       "url": "https://www.arabam.com/ilan/galeriden-satilik-hidromek/gorkem-makine-den-2013-model-satilik-hidromek/45878516",
