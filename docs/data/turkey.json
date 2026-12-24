@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-23T21:23:34Z",
+  "updated": "2026-12-24T03:23:56Z",
   "source": "arabam.com (през Claude)",
   "items": [
+    {
+      "id": "arabam-46420843",
+      "source": "arabam",
+      "type": "sale",
+      "title": "Sahibinden Hidromek 2005 Model",
+      "price": "1.480.000 TL",
+      "location": "Osmaniye Düziçi, Турция",
+      "url": "https://www.arabam.com/ilan/sahibinden-satilik-hidromek/sahibinden-hidromek-2005-model/46420843",
+      "photo": "https://arbstorage.mncdn.com/ilanfotograflari/2026/12/23/46420843/cf0d480b-df5b-4834-99d0-3c64383d4d5b_image_for_silan_46420843_800x600.jpg",
+      "desc": "Hidromek комбиниран багер, 2005 г.",
+      "hint": "beko loder kazici yukleyici hidromek",
+      "year": "2005",
+      "firstSeen": "2026-12-24T03:23:56Z",
+      "date": "2026-12-24T03:23:56Z"
+    },
     {
       "id": "arabam-46425123",
       "source": "arabam",
