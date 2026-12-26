@@ -186,7 +186,8 @@
   "mobilebg-7to64d",
   "kleinanzeigen-10hvmda",
   "kleinanzeigen-fxmc5m",
-  "kleinanzeigen-15k9wzb"
+  "kleinanzeigen-15k9wzb",
+  "kleinanzeigen-1lq1tld"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -279,7 +280,7 @@
   "kleinanzeigen-kx2h09"
  ],
  "diag": {
-  "at": "2026-12-26T14:16:59.821Z",
+  "at": "2026-12-26T18:56:27.224Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
