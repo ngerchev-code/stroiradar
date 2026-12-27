@@ -277,17 +277,18 @@
   "mobilebg-1bvet5v",
   "kleinanzeigen-ho5nl0",
   "bazar-19dhnbz",
-  "kleinanzeigen-kx2h09"
+  "kleinanzeigen-kx2h09",
+  "kleinanzeigen-c6aptj"
  ],
  "diag": {
-  "at": "2026-12-26T22:35:11.578Z",
+  "at": "2026-12-27T01:54:04.195Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W51"
