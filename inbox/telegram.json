@@ -285,7 +285,7 @@
   "kleinanzeigen-c6aptj"
  ],
  "diag": {
-  "at": "2026-12-27T22:57:32.382Z",
+  "at": "2026-12-28T02:31:56.405Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
@@ -295,5 +295,5 @@
   "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
- "sentWeek": "2026-W51"
+ "sentWeek": "2026-W52"
 }
