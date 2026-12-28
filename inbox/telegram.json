@@ -191,7 +191,10 @@
   "kleinanzeigen-16vsh91",
   "kleinanzeigen-15qes15",
   "kleinanzeigen-1w431k6",
-  "kleinanzeigen-919ynq"
+  "kleinanzeigen-919ynq",
+  "mobilebg-1i5g74j",
+  "kleinanzeigen-arikav",
+  "kleinanzeigen-e0wyru"
  ],
  "sentAlarm": [
   "bazar-x81dra",
@@ -285,14 +288,14 @@
   "kleinanzeigen-c6aptj"
  ],
  "diag": {
-  "at": "2026-12-28T10:21:45.196Z",
+  "at": "2026-12-28T20:54:46.556Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W52"
