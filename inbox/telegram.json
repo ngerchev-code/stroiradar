@@ -298,17 +298,19 @@
   "kleinanzeigen-ho5nl0",
   "bazar-19dhnbz",
   "kleinanzeigen-kx2h09",
-  "kleinanzeigen-c6aptj"
+  "kleinanzeigen-c6aptj",
+  "mobilebg-zucwqr",
+  "bazar-1vdtuo1"
  ],
  "diag": {
-  "at": "2027-01-01T09:49:52.197Z",
+  "at": "2027-01-01T17:51:09.498Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "getUpdates: 404 Not Found"
+  "error": "sendMessage: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W52"
