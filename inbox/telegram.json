@@ -303,14 +303,14 @@
   "bazar-1vdtuo1"
  ],
  "diag": {
-  "at": "2027-01-01T17:51:09.498Z",
+  "at": "2027-01-01T23:01:41.583Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W52"
