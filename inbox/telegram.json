@@ -301,14 +301,14 @@
   "kleinanzeigen-c6aptj"
  ],
  "diag": {
-  "at": "2026-12-31T21:33:58.601Z",
+  "at": "2027-01-01T02:06:55.663Z",
   "bot": null,
   "tokenOk": false,
   "updates": 0,
   "pending": null,
   "lastErrorMsg": null,
   "webhook": "няма",
-  "error": "sendMessage: 404 Not Found"
+  "error": "getUpdates: 404 Not Found"
  },
  "welcomed": "5457374164",
  "sentWeek": "2026-W52"
